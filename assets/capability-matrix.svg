@@ -1,36 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175">
-  <rect x="2" y="2" width="1196" height="171" rx="14" fill="#060c17" stroke="#162840" stroke-width="1.5"/>
-  <text x="28" y="32" fill="#38bdf8" font-family="monospace" font-size="11.5" font-weight="700" letter-spacing="2">CORE CAPABILITY MATRIX // 4 ENGINEERING PILLARS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <rect x="2" y="2" width="1196" height="276" rx="16" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <text x="32" y="34" fill="#fb7185" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2">BENTO CAPABILITIES // 4 CORE DOMAINS</text>
 
-  <!-- Pillar 1 -->
-  <rect x="28" y="48" width="272" height="104" rx="10" fill="#091322" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.7"/>
-  <line x1="28" y1="49" x2="300" y2="49" stroke="#10b981" stroke-width="2.5"/>
-  <text x="46" y="74" fill="#10b981" font-family="monospace" font-size="10.5" font-weight="700">01 // FRONTEND &amp; UI</text>
-  <text x="46" y="98" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Web Design</text>
-  <text x="46" y="122" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Modern Responsive Interfaces</text>
-  <text x="46" y="139" fill="#64748b" font-family="monospace" font-size="11">HTML · CSS · JavaScript</text>
+  <!-- Card 1: Web Design -->
+  <rect x="32" y="52" width="556" height="96" rx="12" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="32" y="52" width="6" height="96" rx="3" fill="#f43f5e"/>
+  <text x="56" y="80" fill="#fda4af" font-family="monospace" font-size="11" font-weight="700">01 // FRONTEND &amp; UI</text>
+  <text x="56" y="106" fill="#fafafa" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Web Design &amp; Interactive Interfaces</text>
+  <text x="56" y="130" fill="#a1a1aa" font-family="monospace" font-size="12">HTML5 · CSS3 · Modern JavaScript · Responsive UI/UX</text>
 
-  <!-- Pillar 2 -->
-  <rect x="318" y="48" width="272" height="104" rx="10" fill="#091322" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7"/>
-  <line x1="318" y1="49" x2="590" y2="49" stroke="#38bdf8" stroke-width="2.5"/>
-  <text x="336" y="74" fill="#38bdf8" font-family="monospace" font-size="10.5" font-weight="700">02 // SERVER &amp; APIS</text>
-  <text x="336" y="98" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Backend Engineering</text>
-  <text x="336" y="122" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Scalable APIs &amp; Data Pipelines</text>
-  <text x="336" y="139" fill="#64748b" font-family="monospace" font-size="11">Python · Java · Node.js</text>
+  <!-- Card 2: Backend Engineering -->
+  <rect x="612" y="52" width="556" height="96" rx="12" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="612" y="52" width="6" height="96" rx="3" fill="#f59e0b"/>
+  <text x="636" y="80" fill="#fcd34d" font-family="monospace" font-size="11" font-weight="700">02 // SERVER ARCHITECTURE</text>
+  <text x="636" y="106" fill="#fafafa" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Backend Engineering &amp; APIs</text>
+  <text x="636" y="130" fill="#a1a1aa" font-family="monospace" font-size="12">Python · Java · Node.js · REST APIs · Databases</text>
 
-  <!-- Pillar 3 -->
-  <rect x="608" y="48" width="272" height="104" rx="10" fill="#091322" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.7"/>
-  <line x1="608" y1="49" x2="880" y2="49" stroke="#f59e0b" stroke-width="2.5"/>
-  <text x="626" y="74" fill="#f59e0b" font-family="monospace" font-size="10.5" font-weight="700">03 // PERFORMANCE &amp; OOP</text>
-  <text x="626" y="98" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Systems &amp; Core</text>
-  <text x="626" y="122" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Fast Native Engines &amp; Tooling</text>
-  <text x="626" y="139" fill="#64748b" font-family="monospace" font-size="11">C++ · Java · Python</text>
+  <!-- Card 3: Systems & OOP -->
+  <rect x="32" y="164" width="556" height="96" rx="12" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="32" y="164" width="6" height="96" rx="3" fill="#10b981"/>
+  <text x="56" y="192" fill="#6ee7b7" font-family="monospace" font-size="11" font-weight="700">03 // LOW-LEVEL &amp; PERFORMANCE</text>
+  <text x="56" y="218" fill="#fafafa" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Systems Programming &amp; Automation</text>
+  <text x="56" y="242" fill="#a1a1aa" font-family="monospace" font-size="12">C++ · Java · Python Tooling · CLI Utilities</text>
 
-  <!-- Pillar 4 -->
-  <rect x="898" y="48" width="274" height="104" rx="10" fill="#091322" stroke="#a855f7" stroke-width="1.2" stroke-opacity="0.7"/>
-  <line x1="898" y1="49" x2="1172" y2="49" stroke="#a855f7" stroke-width="2.5"/>
-  <text x="916" y="74" fill="#a855f7" font-family="monospace" font-size="10.5" font-weight="700">04 // INTERNALS &amp; ANALYSIS</text>
-  <text x="916" y="98" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Reverse Engineering</text>
-  <text x="916" y="122" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Binary, Memory &amp; Protocol Deep-Dives</text>
-  <text x="916" y="139" fill="#64748b" font-family="monospace" font-size="11">C++ · Python · Disassembly</text>
+  <!-- Card 4: Reverse Engineering -->
+  <rect x="612" y="164" width="556" height="96" rx="12" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="612" y="164" width="6" height="96" rx="3" fill="#a855f7"/>
+  <text x="636" y="192" fill="#d8b4fe" font-family="monospace" font-size="11" font-weight="700">04 // INTERNALS &amp; SECURITY</text>
+  <text x="636" y="218" fill="#fafafa" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">Reverse Engineering &amp; Analysis</text>
+  <text x="636" y="242" fill="#a1a1aa" font-family="monospace" font-size="12">Binary Inspection · Memory · Protocol Analysis</text>
 </svg>

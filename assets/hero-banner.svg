@@ -1,156 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050912"/>
-      <stop offset="55%" stop-color="#091322"/>
-      <stop offset="100%" stop-color="#0b0f1d"/>
+    <linearGradient id="obsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="60%" stop-color="#110b14"/>
+      <stop offset="100%" stop-color="#0d0b12"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="76%" cy="50%" r="36%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#00e5ff" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#fda4af"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="roseGlow" cx="18%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowPurple" cx="25%" cy="35%" r="45%">
-      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    <radialGradient id="amberGlow" cx="85%" cy="70%" r="40%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
-    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#162235" stroke-width="0.6" stroke-opacity="0.45"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#27272a"/>
     </pattern>
   </defs>
 
-  <!-- Base Frame -->
-  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#bg)" stroke="#1a2c44" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#grid)"/>
-  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#glowCyan)"/>
-  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#glowPurple)"/>
+  <!-- Main Card -->
+  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#obsBg)" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#dots)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#roseGlow)"/>
+  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#amberGlow)"/>
 
-  <!-- HUD Corner Brackets -->
-  <path d="M 18 38 L 18 18 L 38 18" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
-  <path d="M 1162 18 L 1182 18 L 1182 38" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
-  <path d="M 18 382 L 18 402 L 38 402" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
-  <path d="M 1162 402 L 1182 402 L 1182 382" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
+  <!-- Top Window Bar -->
+  <path d="M 2 20 Q 2 2 20 2 L 1180 2 Q 1198 2 1198 20 L 1198 44 L 2 44 Z" fill="#121217" stroke="#27272a" stroke-width="1"/>
+  <circle cx="28" cy="23" r="5.5" fill="#f43f5e"/>
+  <circle cx="48" cy="23" r="5.5" fill="#f59e0b"/>
+  <circle cx="68" cy="23" r="5.5" fill="#10b981"/>
+  <text x="95" y="27" fill="#71717a" font-family="monospace" font-size="12">shreyansh@tfshreyansh:~/profile — zsh</text>
 
-  <!-- Top Telemetry Bar -->
-  <text x="48" y="34" fill="#4b6484" font-family="monospace" font-size="11" letter-spacing="2">SYS.01 // BOOT</text>
-  <text x="330" y="34" fill="#3a516e" font-family="monospace" font-size="11" letter-spacing="2">AGE.18 // DEV.PROFILE</text>
-  <text x="1080" y="34" fill="#4b6484" font-family="monospace" font-size="11" letter-spacing="2">REV.2026.12</text>
+  <!-- Top Right Status Pill -->
+  <rect x="1010" y="11" width="166" height="24" rx="12" fill="#18181b" stroke="#f43f5e" stroke-width="1" stroke-opacity="0.6"/>
+  <circle cx="1026" cy="23" r="3.5" fill="#10b981"/>
+  <text x="1037" y="27" fill="#e4e4e7" font-family="monospace" font-size="11" font-weight="700">AGE 18 · ONLINE</text>
 
-  <!-- Status Line -->
-  <circle cx="52" cy="70" r="4" fill="#10b981" filter="url(#neon)"/>
-  <text x="66" y="74" fill="#10b981" font-family="monospace" font-size="12" letter-spacing="1.5">KERNEL ONLINE</text>
-  <text x="195" y="74" fill="#64748b" font-family="monospace" font-size="12" letter-spacing="1.5">// @TFSHREYANSH · FULL-STACK &amp; INTERNALS</text>
+  <!-- Left Column: Identity -->
+  <text x="44" y="88" fill="#fb7185" font-family="monospace" font-size="13" font-weight="700">&gt; whoami --full-stack --internals</text>
+  <text x="42" y="150" fill="url(#titleGrad)" font-family="Segoe UI, system-ui, sans-serif" font-size="58" font-weight="900" letter-spacing="1.5">SHREYANSH</text>
 
-  <!-- Subtitle -->
-  <text x="48" y="106" fill="#38bdf8" font-family="monospace" font-size="13" letter-spacing="2.2">// WEB DESIGN · BACKEND SYSTEMS · REVERSE ENGINEERING</text>
+  <!-- Role Chips -->
+  <rect x="44" y="170" width="132" height="28" rx="6" fill="#231219" stroke="#f43f5e" stroke-width="1"/>
+  <text x="110" y="188" text-anchor="middle" fill="#fda4af" font-family="monospace" font-size="11.5" font-weight="700">WEB DESIGNER</text>
 
-  <!-- Main Name -->
-  <text x="46" y="160" fill="#f8fafc" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" letter-spacing="2.5" filter="url(#neon)">SHREYANSH</text>
+  <rect x="186" y="170" width="154" height="28" rx="6" fill="#22190d" stroke="#f59e0b" stroke-width="1"/>
+  <text x="263" y="188" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="11.5" font-weight="700">BACKEND ENGINEER</text>
 
-  <!-- Role Pills -->
-  <text x="48" y="192" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">WEB DESIGNER</text>
-  <text x="166" y="192" fill="#475569" font-family="monospace" font-size="13">◆</text>
-  <text x="188" y="192" fill="#a78bfa" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">BACKEND ENGINEER</text>
-  <text x="348" y="192" fill="#475569" font-family="monospace" font-size="13">◆</text>
-  <text x="370" y="192" fill="#fb923c" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">REVERSE ENGINEER</text>
+  <rect x="350" y="170" width="156" height="28" rx="6" fill="#191326" stroke="#a855f7" stroke-width="1"/>
+  <text x="428" y="188" text-anchor="middle" fill="#d8b4fe" font-family="monospace" font-size="11.5" font-weight="700">REVERSE ENGINEER</text>
 
-  <!-- Tagline -->
-  <text x="48" y="224" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5">18 y/o builder crafting modern web interfaces, scalable backends, and low-level reverse engineering tools.</text>
+  <!-- Bio Summary -->
+  <text x="44" y="226" fill="#a1a1aa" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5">18 y/o developer crafting modern web interfaces, scalable backends &amp; binary analysis tools.</text>
 
-  <!-- 4 Stat Cards -->
-  <!-- Card 1 -->
-  <rect x="48" y="252" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#1e3a5f" stroke-width="1.2"/>
-  <text x="64" y="275" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">AGE 18 · DEVELOPER</text>
-  <text x="64" y="296" fill="#64748b" font-family="Segoe UI, sans-serif" font-size="12">Building Full-Stack &amp; Low-Level</text>
+  <!-- 2x2 Bento Mini-Cards -->
+  <rect x="44" y="252" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="44" y="252" width="4" height="72" rx="2" fill="#f43f5e"/>
+  <text x="62" y="276" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">CORE LANGUAGES</text>
+  <text x="62" y="302" fill="#f4f4f5" font-family="monospace" font-size="14" font-weight="700">Python · C++ · Java · JS</text>
 
-  <!-- Card 2 -->
-  <rect x="328" y="252" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#155e75" stroke-width="1.2"/>
-  <text x="344" y="275" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">4 CORE LANGUAGES</text>
-  <text x="344" y="296" fill="#38bdf8" font-family="monospace" font-size="12">Python · C++ · Java · JavaScript</text>
+  <rect x="334" y="252" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="334" y="252" width="4" height="72" rx="2" fill="#f59e0b"/>
+  <text x="352" y="276" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">WEB &amp; BACKEND</text>
+  <text x="352" y="302" fill="#f4f4f5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">UI/UX · REST APIs · Systems</text>
 
-  <!-- Card 3 -->
-  <rect x="48" y="326" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#7c2d12" stroke-width="1.2"/>
-  <text x="64" y="349" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">WEB &amp; BACKEND</text>
-  <text x="64" y="370" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">UI/UX Design · REST APIs · Systems</text>
+  <rect x="44" y="338" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="44" y="338" width="4" height="72" rx="2" fill="#a855f7"/>
+  <text x="62" y="362" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">LOW-LEVEL &amp; SECURITY</text>
+  <text x="62" y="388" fill="#f4f4f5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Reverse Engineering</text>
 
-  <!-- Card 4 -->
-  <rect x="328" y="326" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1.2"/>
-  <text x="344" y="349" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">REVERSE ENGINEERING</text>
-  <text x="344" y="370" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Binary, Memory &amp; Protocol Analysis</text>
+  <rect x="334" y="338" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
+  <rect x="334" y="338" width="4" height="72" rx="2" fill="#10b981"/>
+  <text x="352" y="362" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">STATUS</text>
+  <text x="352" y="388" fill="#6ee7b7" font-family="monospace" font-size="14" font-weight="700">Building &amp; Exploring @ 18</text>
 
-  <!-- Right Side: Hexagonal Topology Graph -->
-  <g transform="translate(895, 212)">
-    <!-- Outer Orbital Rings -->
-    <circle cx="0" cy="0" r="145" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
-    <circle cx="0" cy="0" r="95" fill="none" stroke="#0f344c" stroke-width="1"/>
+  <!-- Right Column: Terminal Bento Card -->
+  <rect x="640" y="72" width="516" height="338" rx="12" fill="#0c0c10" stroke="#27272a" stroke-width="1.5"/>
+  <rect x="640" y="72" width="516" height="34" rx="12" fill="#14141a"/>
+  <text x="660" y="94" fill="#a1a1aa" font-family="monospace" font-size="11.5" font-weight="700">neofetch --dev tfshreyansh</text>
+  <text x="1118" y="94" fill="#f43f5e" font-family="monospace" font-size="11">v2.0</text>
 
-    <!-- Connecting Lines from Center to 6 Nodes -->
-    <line x1="0" y1="0" x2="0" y2="-135" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.55"/>
-    <line x1="0" y1="0" x2="122" y2="-65" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.55"/>
-    <line x1="0" y1="0" x2="122" y2="65" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.55"/>
-    <line x1="0" y1="0" x2="0" y2="135" stroke="#ec4899" stroke-width="1.2" stroke-opacity="0.55"/>
-    <line x1="0" y1="0" x2="-122" y2="65" stroke="#8b5cf6" stroke-width="1.2" stroke-opacity="0.55"/>
-    <line x1="0" y1="0" x2="-122" y2="-65" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55"/>
+  <!-- Terminal Content -->
+  <text x="662" y="132" fill="#f43f5e" font-family="monospace" font-size="12.5" font-weight="700">handle</text>
+  <text x="756" y="132" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="132" fill="#e4e4e7" font-family="monospace" font-size="12.5">@tfshreyansh</text>
 
-    <!-- Hex Perimeter -->
-    <polygon points="0,-135 122,-65 122,65 0,135 -122,65 -122,-65" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-opacity="0.7"/>
+  <text x="662" y="158" fill="#f59e0b" font-family="monospace" font-size="12.5" font-weight="700">age</text>
+  <text x="756" y="158" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="158" fill="#fcd34d" font-family="monospace" font-size="12.5">18</text>
 
-    <!-- Center Core Cube -->
-    <g filter="url(#neon)">
-      <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#06283d" stroke="#00e5ff" stroke-width="2"/>
-      <polyline points="-24,-14 0,0 24,-14" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
-      <line x1="0" y1="0" x2="0" y2="28" stroke="#00e5ff" stroke-width="1.5"/>
-    </g>
-    <rect x="-42" y="34" width="84" height="20" rx="4" fill="#061220" stroke="#00e5ff" stroke-width="1"/>
-    <text x="0" y="48" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="700">SHREYANSH</text>
+  <text x="662" y="184" fill="#10b981" font-family="monospace" font-size="12.5" font-weight="700">languages</text>
+  <text x="756" y="184" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="184" fill="#6ee7b7" font-family="monospace" font-size="12.5">["Python", "C++", "Java", "JavaScript"]</text>
 
-    <!-- Node 1: Top - PYTHON -->
-    <g transform="translate(0, -135)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2a1215" stroke="#f87171" stroke-width="1.5"/>
-      <rect x="-32" y="-36" width="64" height="16" rx="3" fill="#0b1320" stroke="#f87171" stroke-width="0.9"/>
-      <text x="0" y="-25" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="9.5" font-weight="700">PYTHON</text>
-    </g>
+  <text x="662" y="210" fill="#a855f7" font-family="monospace" font-size="12.5" font-weight="700">frontend</text>
+  <text x="756" y="210" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="210" fill="#e4e4e7" font-family="monospace" font-size="12.5">Web Design, Responsive UI/UX</text>
 
-    <!-- Node 2: Top Right - BACKEND -->
-    <g transform="translate(122, -65)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0a2922" stroke="#10b981" stroke-width="1.5"/>
-      <rect x="-34" y="20" width="68" height="16" rx="3" fill="#0b1320" stroke="#10b981" stroke-width="0.9"/>
-      <text x="0" y="31" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="9.5" font-weight="700">BACKEND</text>
-    </g>
+  <text x="662" y="236" fill="#38bdf8" font-family="monospace" font-size="12.5" font-weight="700">backend</text>
+  <text x="756" y="236" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="236" fill="#e4e4e7" font-family="monospace" font-size="12.5">REST APIs, Databases, Servers</text>
 
-    <!-- Node 3: Bottom Right - JAVA -->
-    <g transform="translate(122, 65)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2b1f09" stroke="#f59e0b" stroke-width="1.5"/>
-      <rect x="-28" y="20" width="56" height="16" rx="3" fill="#0b1320" stroke="#f59e0b" stroke-width="0.9"/>
-      <text x="0" y="31" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="9.5" font-weight="700">JAVA</text>
-    </g>
+  <text x="662" y="262" fill="#fb7185" font-family="monospace" font-size="12.5" font-weight="700">rev_eng</text>
+  <text x="756" y="262" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
+  <text x="774" y="262" fill="#fda4af" font-family="monospace" font-size="12.5">Binaries, Memory &amp; Protocols</text>
 
-    <!-- Node 4: Bottom - REV-ENG -->
-    <g transform="translate(0, 135)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2b0f24" stroke="#ec4899" stroke-width="1.5"/>
-      <rect x="-36" y="20" width="72" height="16" rx="3" fill="#0b1320" stroke="#ec4899" stroke-width="0.9"/>
-      <text x="0" y="31" text-anchor="middle" fill="#f9a8d4" font-family="monospace" font-size="9.5" font-weight="700">REV-ENG</text>
-    </g>
+  <!-- Color Swatch Bar + Signal Wave -->
+  <line x1="662" y1="286" x2="1134" y2="286" stroke="#27272a" stroke-width="1"/>
+  <text x="662" y="310" fill="#71717a" font-family="monospace" font-size="11">STACK TELEMETRY // ACTIVE</text>
 
-    <!-- Node 5: Bottom Left - WEB UI -->
-    <g transform="translate(-122, 65)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#1e1336" stroke="#8b5cf6" stroke-width="1.5"/>
-      <rect x="-36" y="20" width="72" height="16" rx="3" fill="#0b1320" stroke="#8b5cf6" stroke-width="0.9"/>
-      <text x="0" y="31" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="9.5" font-weight="700">WEB DESIGN</text>
-    </g>
+  <!-- Signal Bars -->
+  <rect x="662" y="326" width="110" height="8" rx="4" fill="#f43f5e"/>
+  <rect x="780" y="326" width="110" height="8" rx="4" fill="#f59e0b"/>
+  <rect x="898" y="326" width="110" height="8" rx="4" fill="#10b981"/>
+  <rect x="1016" y="326" width="118" height="8" rx="4" fill="#a855f7"/>
 
-    <!-- Node 6: Top Left - C++ / JS -->
-    <g transform="translate(-122, -65)">
-      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0b253a" stroke="#38bdf8" stroke-width="1.5"/>
-      <rect x="-34" y="20" width="68" height="16" rx="3" fill="#0b1320" stroke="#38bdf8" stroke-width="0.9"/>
-      <text x="0" y="31" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="9.5" font-weight="700">C++ / JS</text>
-    </g>
-  </g>
+  <text x="662" y="358" fill="#52525b" font-family="monospace" font-size="11">$ ./build --clean --fast --secure</text>
+  <text x="662" y="382" fill="#10b981" font-family="monospace" font-size="11.5">[OK] Ready for collaboration &amp; new projects.</text>
 </svg>

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="55%" stop-color="#091322"/>
+      <stop offset="100%" stop-color="#0b0f1d"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#00e5ff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="25%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#162235" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#bg)" stroke="#1a2c44" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#glowCyan)"/>
+  <rect x="2" y="2" width="1196" height="416" rx="16" fill="url(#glowPurple)"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 18 38 L 18 18 L 38 18" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M 1162 18 L 1182 18 L 1182 38" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M 18 382 L 18 402 L 38 402" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M 1162 402 L 1182 402 L 1182 382" fill="none" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.7"/>
+
+  <!-- Top Telemetry Bar -->
+  <text x="48" y="34" fill="#4b6484" font-family="monospace" font-size="11" letter-spacing="2">SYS.01 // BOOT</text>
+  <text x="330" y="34" fill="#3a516e" font-family="monospace" font-size="11" letter-spacing="2">AGE.18 // DEV.PROFILE</text>
+  <text x="1080" y="34" fill="#4b6484" font-family="monospace" font-size="11" letter-spacing="2">REV.2026.12</text>
+
+  <!-- Status Line -->
+  <circle cx="52" cy="70" r="4" fill="#10b981" filter="url(#neon)"/>
+  <text x="66" y="74" fill="#10b981" font-family="monospace" font-size="12" letter-spacing="1.5">KERNEL ONLINE</text>
+  <text x="195" y="74" fill="#64748b" font-family="monospace" font-size="12" letter-spacing="1.5">// @TFSHREYANSH · FULL-STACK &amp; INTERNALS</text>
+
+  <!-- Subtitle -->
+  <text x="48" y="106" fill="#38bdf8" font-family="monospace" font-size="13" letter-spacing="2.2">// WEB DESIGN · BACKEND SYSTEMS · REVERSE ENGINEERING</text>
+
+  <!-- Main Name -->
+  <text x="46" y="160" fill="#f8fafc" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="54" font-weight="900" letter-spacing="2.5" filter="url(#neon)">SHREYANSH</text>
+
+  <!-- Role Pills -->
+  <text x="48" y="192" fill="#38bdf8" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">WEB DESIGNER</text>
+  <text x="166" y="192" fill="#475569" font-family="monospace" font-size="13">◆</text>
+  <text x="188" y="192" fill="#a78bfa" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">BACKEND ENGINEER</text>
+  <text x="348" y="192" fill="#475569" font-family="monospace" font-size="13">◆</text>
+  <text x="370" y="192" fill="#fb923c" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1.2">REVERSE ENGINEER</text>
+
+  <!-- Tagline -->
+  <text x="48" y="224" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5">18 y/o builder crafting modern web interfaces, scalable backends, and low-level reverse engineering tools.</text>
+
+  <!-- 4 Stat Cards -->
+  <!-- Card 1 -->
+  <rect x="48" y="252" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#1e3a5f" stroke-width="1.2"/>
+  <text x="64" y="275" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">AGE 18 · DEVELOPER</text>
+  <text x="64" y="296" fill="#64748b" font-family="Segoe UI, sans-serif" font-size="12">Building Full-Stack &amp; Low-Level</text>
+
+  <!-- Card 2 -->
+  <rect x="328" y="252" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#155e75" stroke-width="1.2"/>
+  <text x="344" y="275" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">4 CORE LANGUAGES</text>
+  <text x="344" y="296" fill="#38bdf8" font-family="monospace" font-size="12">Python · C++ · Java · JavaScript</text>
+
+  <!-- Card 3 -->
+  <rect x="48" y="326" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#7c2d12" stroke-width="1.2"/>
+  <text x="64" y="349" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">WEB &amp; BACKEND</text>
+  <text x="64" y="370" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">UI/UX Design · REST APIs · Systems</text>
+
+  <!-- Card 4 -->
+  <rect x="328" y="326" width="265" height="60" rx="8" fill="#091322" fill-opacity="0.85" stroke="#4c1d95" stroke-width="1.2"/>
+  <text x="344" y="349" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">REVERSE ENGINEERING</text>
+  <text x="344" y="370" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Binary, Memory &amp; Protocol Analysis</text>
+
+  <!-- Right Side: Hexagonal Topology Graph -->
+  <g transform="translate(895, 212)">
+    <!-- Outer Orbital Rings -->
+    <circle cx="0" cy="0" r="145" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="95" fill="none" stroke="#0f344c" stroke-width="1"/>
+
+    <!-- Connecting Lines from Center to 6 Nodes -->
+    <line x1="0" y1="0" x2="0" y2="-135" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="0" y1="0" x2="122" y2="-65" stroke="#10b981" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="0" y1="0" x2="122" y2="65" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="0" y1="0" x2="0" y2="135" stroke="#ec4899" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="0" y1="0" x2="-122" y2="65" stroke="#8b5cf6" stroke-width="1.2" stroke-opacity="0.55"/>
+    <line x1="0" y1="0" x2="-122" y2="-65" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55"/>
+
+    <!-- Hex Perimeter -->
+    <polygon points="0,-135 122,-65 122,65 0,135 -122,65 -122,-65" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-opacity="0.7"/>
+
+    <!-- Center Core Cube -->
+    <g filter="url(#neon)">
+      <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#06283d" stroke="#00e5ff" stroke-width="2"/>
+      <polyline points="-24,-14 0,0 24,-14" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#00e5ff" stroke-width="1.5"/>
+    </g>
+    <rect x="-42" y="34" width="84" height="20" rx="4" fill="#061220" stroke="#00e5ff" stroke-width="1"/>
+    <text x="0" y="48" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="10" font-weight="700">SHREYANSH</text>
+
+    <!-- Node 1: Top - PYTHON -->
+    <g transform="translate(0, -135)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2a1215" stroke="#f87171" stroke-width="1.5"/>
+      <rect x="-32" y="-36" width="64" height="16" rx="3" fill="#0b1320" stroke="#f87171" stroke-width="0.9"/>
+      <text x="0" y="-25" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="9.5" font-weight="700">PYTHON</text>
+    </g>
+
+    <!-- Node 2: Top Right - BACKEND -->
+    <g transform="translate(122, -65)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0a2922" stroke="#10b981" stroke-width="1.5"/>
+      <rect x="-34" y="20" width="68" height="16" rx="3" fill="#0b1320" stroke="#10b981" stroke-width="0.9"/>
+      <text x="0" y="31" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="9.5" font-weight="700">BACKEND</text>
+    </g>
+
+    <!-- Node 3: Bottom Right - JAVA -->
+    <g transform="translate(122, 65)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2b1f09" stroke="#f59e0b" stroke-width="1.5"/>
+      <rect x="-28" y="20" width="56" height="16" rx="3" fill="#0b1320" stroke="#f59e0b" stroke-width="0.9"/>
+      <text x="0" y="31" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="9.5" font-weight="700">JAVA</text>
+    </g>
+
+    <!-- Node 4: Bottom - REV-ENG -->
+    <g transform="translate(0, 135)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#2b0f24" stroke="#ec4899" stroke-width="1.5"/>
+      <rect x="-36" y="20" width="72" height="16" rx="3" fill="#0b1320" stroke="#ec4899" stroke-width="0.9"/>
+      <text x="0" y="31" text-anchor="middle" fill="#f9a8d4" font-family="monospace" font-size="9.5" font-weight="700">REV-ENG</text>
+    </g>
+
+    <!-- Node 5: Bottom Left - WEB UI -->
+    <g transform="translate(-122, 65)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#1e1336" stroke="#8b5cf6" stroke-width="1.5"/>
+      <rect x="-36" y="20" width="72" height="16" rx="3" fill="#0b1320" stroke="#8b5cf6" stroke-width="0.9"/>
+      <text x="0" y="31" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="9.5" font-weight="700">WEB DESIGN</text>
+    </g>
+
+    <!-- Node 6: Top Left - C++ / JS -->
+    <g transform="translate(-122, -65)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#0b253a" stroke="#38bdf8" stroke-width="1.5"/>
+      <rect x="-34" y="20" width="68" height="16" rx="3" fill="#0b1320" stroke="#38bdf8" stroke-width="0.9"/>
+      <text x="0" y="31" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="9.5" font-weight="700">C++ / JS</text>
+    </g>
+  </g>
+</svg>

@@ -1,20 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 32" width="1000" height="32">
   <defs>
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00e5ff" stop-opacity="0.6"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
-      <stop offset="75%" stop-color="#8b5cf6" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    <linearGradient id="crimsonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#f43f5e" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="80" y1="16" x2="920" y2="16" stroke="url(#lineGrad)" stroke-width="1.2"/>
-  <circle cx="290" cy="16" r="2.5" fill="#00e5ff"/>
-  <circle cx="710" cy="16" r="2.5" fill="#8b5cf6"/>
-  <line x1="455" y1="11" x2="455" y2="21" stroke="#334155" stroke-width="1.5"/>
-  <line x1="472" y1="13" x2="472" y2="19" stroke="#475569" stroke-width="1.5"/>
-  <line x1="528" y1="13" x2="528" y2="19" stroke="#475569" stroke-width="1.5"/>
-  <line x1="545" y1="11" x2="545" y2="21" stroke="#334155" stroke-width="1.5"/>
-  <polygon points="500,6 510,16 500,26 490,16" fill="#061220" stroke="#00e5ff" stroke-width="2"/>
-  <circle cx="500" cy="16" r="3" fill="#00e5ff"/>
+  <line x1="60" y1="16" x2="940" y2="16" stroke="url(#crimsonLine)" stroke-width="1.5"/>
+  <rect x="478" y="8" width="44" height="16" rx="4" fill="#09090b" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="500" y="19.5" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="10" font-weight="700">///</text>
 </svg>

@@ -1,125 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
-  <defs>
-    <linearGradient id="obsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09090b"/>
-      <stop offset="60%" stop-color="#110b14"/>
-      <stop offset="100%" stop-color="#0d0b12"/>
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#fda4af"/>
-      <stop offset="100%" stop-color="#fbbf24"/>
-    </linearGradient>
-    <radialGradient id="roseGlow" cx="18%" cy="30%" r="45%">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="amberGlow" cx="85%" cy="70%" r="40%">
-      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#27272a"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <!-- Warm Espresso Surface -->
+  <rect x="1" y="1" width="1198" height="418" rx="12" fill="#111110" stroke="#292724" stroke-width="1.5"/>
 
-  <!-- Main Card -->
-  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#obsBg)" stroke="#27272a" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#dots)"/>
-  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#roseGlow)"/>
-  <rect x="2" y="2" width="1196" height="436" rx="18" fill="url(#amberGlow)"/>
+  <!-- Top Hairline Metadata Bar -->
+  <line x1="48" y1="56" x2="1152" y2="56" stroke="#292724" stroke-width="1"/>
+  <circle cx="54" cy="34" r="4" fill="#d95d39"/>
+  <text x="68" y="38" fill="#f3efe6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5">TFSHREYANSH</text>
+  <text x="1152" y="38" text-anchor="end" fill="#8c857b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.5">AGE 18  /  DEVELOPER</text>
 
-  <!-- Top Window Bar -->
-  <path d="M 2 20 Q 2 2 20 2 L 1180 2 Q 1198 2 1198 20 L 1198 44 L 2 44 Z" fill="#121217" stroke="#27272a" stroke-width="1"/>
-  <circle cx="28" cy="23" r="5.5" fill="#f43f5e"/>
-  <circle cx="48" cy="23" r="5.5" fill="#f59e0b"/>
-  <circle cx="68" cy="23" r="5.5" fill="#10b981"/>
-  <text x="95" y="27" fill="#71717a" font-family="monospace" font-size="12">shreyansh@tfshreyansh:~/profile — zsh</text>
+  <!-- Vertical Swiss Grid Divider -->
+  <line x1="700" y1="56" x2="700" y2="372" stroke="#292724" stroke-width="1"/>
 
-  <!-- Top Right Status Pill -->
-  <rect x="1010" y="11" width="166" height="24" rx="12" fill="#18181b" stroke="#f43f5e" stroke-width="1" stroke-opacity="0.6"/>
-  <circle cx="1026" cy="23" r="3.5" fill="#10b981"/>
-  <text x="1037" y="27" fill="#e4e4e7" font-family="monospace" font-size="11" font-weight="700">AGE 18 · ONLINE</text>
+  <!-- Left Column: Editorial Typography -->
+  <text x="48" y="148" fill="#f3efe6" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.5">Shreyansh.</text>
+  <text x="50" y="192" fill="#d95d39" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.2">Web Design, Backend &amp; Reverse Engineering</text>
 
-  <!-- Left Column: Identity -->
-  <text x="44" y="88" fill="#fb7185" font-family="monospace" font-size="13" font-weight="700">&gt; whoami --full-stack --internals</text>
-  <text x="42" y="150" fill="url(#titleGrad)" font-family="Segoe UI, system-ui, sans-serif" font-size="58" font-weight="900" letter-spacing="1.5">SHREYANSH</text>
+  <text x="50" y="242" fill="#a8a196" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="15">18-year-old developer building clean web interfaces, reliable</text>
+  <text x="50" y="266" fill="#a8a196" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="15">server-side systems, and tools for dissecting software internals.</text>
 
-  <!-- Role Chips -->
-  <rect x="44" y="170" width="132" height="28" rx="6" fill="#231219" stroke="#f43f5e" stroke-width="1"/>
-  <text x="110" y="188" text-anchor="middle" fill="#fda4af" font-family="monospace" font-size="11.5" font-weight="700">WEB DESIGNER</text>
+  <!-- Minimalist Language Pills (Warm Monolith Style) -->
+  <g transform="translate(50, 306)">
+    <rect x="0" y="0" width="96" height="32" rx="6" fill="#1a1917" stroke="#2e2b27" stroke-width="1"/>
+    <circle cx="16" cy="16" r="3" fill="#d4a373"/>
+    <text x="28" y="20" fill="#f3efe6" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">Python</text>
 
-  <rect x="186" y="170" width="154" height="28" rx="6" fill="#22190d" stroke="#f59e0b" stroke-width="1"/>
-  <text x="263" y="188" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="11.5" font-weight="700">BACKEND ENGINEER</text>
+    <rect x="108" y="0" width="76" height="32" rx="6" fill="#1a1917" stroke="#2e2b27" stroke-width="1"/>
+    <circle cx="124" cy="16" r="3" fill="#d95d39"/>
+    <text x="136" y="20" fill="#f3efe6" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">C++</text>
 
-  <rect x="350" y="170" width="156" height="28" rx="6" fill="#191326" stroke="#a855f7" stroke-width="1"/>
-  <text x="428" y="188" text-anchor="middle" fill="#d8b4fe" font-family="monospace" font-size="11.5" font-weight="700">REVERSE ENGINEER</text>
+    <rect x="196" y="0" width="80" height="32" rx="6" fill="#1a1917" stroke="#2e2b27" stroke-width="1"/>
+    <circle cx="212" cy="16" r="3" fill="#7a9a7e"/>
+    <text x="224" y="20" fill="#f3efe6" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">Java</text>
 
-  <!-- Bio Summary -->
-  <text x="44" y="226" fill="#a1a1aa" font-family="Segoe UI, system-ui, sans-serif" font-size="14.5">18 y/o developer crafting modern web interfaces, scalable backends &amp; binary analysis tools.</text>
+    <rect x="288" y="0" width="122" height="32" rx="6" fill="#1a1917" stroke="#2e2b27" stroke-width="1"/>
+    <circle cx="304" cy="16" r="3" fill="#d4a373"/>
+    <text x="316" y="20" fill="#f3efe6" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="600">JavaScript</text>
+  </g>
 
-  <!-- 2x2 Bento Mini-Cards -->
-  <rect x="44" y="252" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
-  <rect x="44" y="252" width="4" height="72" rx="2" fill="#f43f5e"/>
-  <text x="62" y="276" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">CORE LANGUAGES</text>
-  <text x="62" y="302" fill="#f4f4f5" font-family="monospace" font-size="14" font-weight="700">Python · C++ · Java · JS</text>
+  <!-- Right Column: Swiss Spec Index -->
+  <text x="736" y="96" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.5">INDEX // DISCIPLINES</text>
 
-  <rect x="334" y="252" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
-  <rect x="334" y="252" width="4" height="72" rx="2" fill="#f59e0b"/>
-  <text x="352" y="276" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">WEB &amp; BACKEND</text>
-  <text x="352" y="302" fill="#f4f4f5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">UI/UX · REST APIs · Systems</text>
+  <!-- Row 01 -->
+  <line x1="736" y1="114" x2="1152" y2="114" stroke="#292724" stroke-width="1"/>
+  <text x="736" y="142" fill="#d95d39" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">01</text>
+  <text x="772" y="142" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Web Design</text>
+  <text x="1152" y="142" text-anchor="end" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="12">UI / CSS / JS</text>
 
-  <rect x="44" y="338" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
-  <rect x="44" y="338" width="4" height="72" rx="2" fill="#a855f7"/>
-  <text x="62" y="362" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">LOW-LEVEL &amp; SECURITY</text>
-  <text x="62" y="388" fill="#f4f4f5" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Reverse Engineering</text>
+  <!-- Row 02 -->
+  <line x1="736" y1="162" x2="1152" y2="162" stroke="#292724" stroke-width="1"/>
+  <text x="736" y="190" fill="#d4a373" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">02</text>
+  <text x="772" y="190" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Backend</text>
+  <text x="1152" y="190" text-anchor="end" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="12">APIs / Python / Java</text>
 
-  <rect x="334" y="338" width="275" height="72" rx="10" fill="#121217" stroke="#27272a" stroke-width="1.2"/>
-  <rect x="334" y="338" width="4" height="72" rx="2" fill="#10b981"/>
-  <text x="352" y="362" fill="#71717a" font-family="monospace" font-size="10.5" font-weight="700">STATUS</text>
-  <text x="352" y="388" fill="#6ee7b7" font-family="monospace" font-size="14" font-weight="700">Building &amp; Exploring @ 18</text>
+  <!-- Row 03 -->
+  <line x1="736" y1="210" x2="1152" y2="210" stroke="#292724" stroke-width="1"/>
+  <text x="736" y="238" fill="#7a9a7e" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">03</text>
+  <text x="772" y="238" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Systems</text>
+  <text x="1152" y="238" text-anchor="end" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="12">C++ / Native</text>
 
-  <!-- Right Column: Terminal Bento Card -->
-  <rect x="640" y="72" width="516" height="338" rx="12" fill="#0c0c10" stroke="#27272a" stroke-width="1.5"/>
-  <rect x="640" y="72" width="516" height="34" rx="12" fill="#14141a"/>
-  <text x="660" y="94" fill="#a1a1aa" font-family="monospace" font-size="11.5" font-weight="700">neofetch --dev tfshreyansh</text>
-  <text x="1118" y="94" fill="#f43f5e" font-family="monospace" font-size="11">v2.0</text>
+  <!-- Row 04 -->
+  <line x1="736" y1="258" x2="1152" y2="258" stroke="#292724" stroke-width="1"/>
+  <text x="736" y="286" fill="#d95d39" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="700">04</text>
+  <text x="772" y="286" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="600">Reverse Eng.</text>
+  <text x="1152" y="286" text-anchor="end" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="12">Binaries / Protocols</text>
 
-  <!-- Terminal Content -->
-  <text x="662" y="132" fill="#f43f5e" font-family="monospace" font-size="12.5" font-weight="700">handle</text>
-  <text x="756" y="132" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="132" fill="#e4e4e7" font-family="monospace" font-size="12.5">@tfshreyansh</text>
+  <line x1="736" y1="306" x2="1152" y2="306" stroke="#292724" stroke-width="1"/>
 
-  <text x="662" y="158" fill="#f59e0b" font-family="monospace" font-size="12.5" font-weight="700">age</text>
-  <text x="756" y="158" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="158" fill="#fcd34d" font-family="monospace" font-size="12.5">18</text>
+  <!-- Subtle Geometric Mark -->
+  <g transform="translate(736, 326)">
+    <rect x="0" y="0" width="12" height="12" fill="#d95d39"/>
+    <rect x="16" y="0" width="12" height="12" fill="#d4a373"/>
+    <rect x="32" y="0" width="12" height="12" fill="#7a9a7e"/>
+    <rect x="48" y="0" width="12" height="12" fill="#292724"/>
+    <text x="416" y="10" text-anchor="end" fill="#6b655e" font-family="ui-monospace, Menlo, monospace" font-size="11">BUILD · INSPECT · REFINE</text>
+  </g>
 
-  <text x="662" y="184" fill="#10b981" font-family="monospace" font-size="12.5" font-weight="700">languages</text>
-  <text x="756" y="184" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="184" fill="#6ee7b7" font-family="monospace" font-size="12.5">["Python", "C++", "Java", "JavaScript"]</text>
-
-  <text x="662" y="210" fill="#a855f7" font-family="monospace" font-size="12.5" font-weight="700">frontend</text>
-  <text x="756" y="210" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="210" fill="#e4e4e7" font-family="monospace" font-size="12.5">Web Design, Responsive UI/UX</text>
-
-  <text x="662" y="236" fill="#38bdf8" font-family="monospace" font-size="12.5" font-weight="700">backend</text>
-  <text x="756" y="236" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="236" fill="#e4e4e7" font-family="monospace" font-size="12.5">REST APIs, Databases, Servers</text>
-
-  <text x="662" y="262" fill="#fb7185" font-family="monospace" font-size="12.5" font-weight="700">rev_eng</text>
-  <text x="756" y="262" fill="#52525b" font-family="monospace" font-size="12.5">:</text>
-  <text x="774" y="262" fill="#fda4af" font-family="monospace" font-size="12.5">Binaries, Memory &amp; Protocols</text>
-
-  <!-- Color Swatch Bar + Signal Wave -->
-  <line x1="662" y1="286" x2="1134" y2="286" stroke="#27272a" stroke-width="1"/>
-  <text x="662" y="310" fill="#71717a" font-family="monospace" font-size="11">STACK TELEMETRY // ACTIVE</text>
-
-  <!-- Signal Bars -->
-  <rect x="662" y="326" width="110" height="8" rx="4" fill="#f43f5e"/>
-  <rect x="780" y="326" width="110" height="8" rx="4" fill="#f59e0b"/>
-  <rect x="898" y="326" width="110" height="8" rx="4" fill="#10b981"/>
-  <rect x="1016" y="326" width="118" height="8" rx="4" fill="#a855f7"/>
-
-  <text x="662" y="358" fill="#52525b" font-family="monospace" font-size="11">$ ./build --clean --fast --secure</text>
-  <text x="662" y="382" fill="#10b981" font-family="monospace" font-size="11.5">[OK] Ready for collaboration &amp; new projects.</text>
+  <!-- Bottom Hairline -->
+  <line x1="48" y1="372" x2="1152" y2="372" stroke="#292724" stroke-width="1"/>
+  <text x="48" y="396" fill="#6b655e" font-family="ui-monospace, Menlo, monospace" font-size="11">github.com/tfshreyansh</text>
+  <text x="1152" y="396" text-anchor="end" fill="#6b655e" font-family="ui-monospace, Menlo, monospace" font-size="11">2027</text>
 </svg>

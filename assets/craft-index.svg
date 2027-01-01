@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <rect x="1" y="1" width="1198" height="258" rx="12" fill="#111110" stroke="#292724" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="44" y="42" fill="#8c857b" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.8">AREAS OF WORK</text>
+  <line x1="44" y1="58" x2="1156" y2="58" stroke="#292724" stroke-width="1"/>
+
+  <!-- Column Dividers -->
+  <line x1="414" y1="58" x2="414" y2="232" stroke="#292724" stroke-width="1"/>
+  <line x1="786" y1="58" x2="786" y2="232" stroke="#292724" stroke-width="1"/>
+
+  <!-- Col 1: Web Design -->
+  <rect x="44" y="80" width="28" height="4" rx="2" fill="#d95d39"/>
+  <text x="44" y="114" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700">Web Design</text>
+  <text x="44" y="144" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">Responsive layouts, clean</text>
+  <text x="44" y="164" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">typography, and interactive</text>
+  <text x="44" y="184" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">frontend experiences.</text>
+  <text x="44" y="218" fill="#d4a373" font-family="ui-monospace, Menlo, monospace" font-size="11.5">HTML  ·  CSS  ·  JavaScript</text>
+
+  <!-- Col 2: Backend Engineering -->
+  <rect x="446" y="80" width="28" height="4" rx="2" fill="#7a9a7e"/>
+  <text x="446" y="114" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700">Backend &amp; Systems</text>
+  <text x="446" y="144" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">REST APIs, server-side logic,</text>
+  <text x="446" y="164" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">automation scripts, and</text>
+  <text x="446" y="184" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">native C++ performance.</text>
+  <text x="446" y="218" fill="#7a9a7e" font-family="ui-monospace, Menlo, monospace" font-size="11.5">Python  ·  Java  ·  C++</text>
+
+  <!-- Col 3: Reverse Engineering -->
+  <rect x="818" y="80" width="28" height="4" rx="2" fill="#d4a373"/>
+  <text x="818" y="114" fill="#f3efe6" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700">Reverse Engineering</text>
+  <text x="818" y="144" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">Analyzing binaries, memory</text>
+  <text x="818" y="164" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">structures, and network</text>
+  <text x="818" y="184" fill="#a8a196" font-family="Inter, Segoe UI, sans-serif" font-size="13.5">protocols under the hood.</text>
+  <text x="818" y="218" fill="#d95d39" font-family="ui-monospace, Menlo, monospace" font-size="11.5">Binaries  ·  Protocols  ·  Debug</text>
+</svg>
